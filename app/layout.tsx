@@ -15,6 +15,13 @@ export const metadata: Metadata = {
   title: "FTC Adriano - Functional Training Center",
   description: "La prima boutique che modella il tuo corpo in modo libero",
   generator: "v0.app",
+  icons: {
+    icon: [
+      { url: "/cropped-favicon-ftc-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/cropped-favicon-ftc-192x192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [{ url: "/cropped-favicon-ftc-180x180.png", sizes: "180x180", type: "image/png" }],
+  },
 }
 
 export default function RootLayout({

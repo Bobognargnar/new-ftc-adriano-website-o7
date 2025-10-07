@@ -1,4 +1,5 @@
 import Image from "next/image"
+import { ImageCarousel } from "./image-carousel"
 
 export function Hero() {
   return (
@@ -17,8 +18,8 @@ export function Hero() {
         />
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center">
-            <div className="w-32 h-32 md:w-40 md:h-40 mx-auto mb-4 relative">
-              <Image src="/ftc-logo-circular-badge-with-yellow-and-black.jpg" alt="FTC Logo" fill className="object-contain" />
+            <div className="w-40 h-40 md:w-52 md:h-52 mx-auto mb-4 relative">
+              <Image src="/cropped-favicon-ftc-270x270.png" alt="FTC Logo" fill className="object-contain" />
             </div>
           </div>
         </div>
@@ -38,10 +39,7 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Feature image */}
-      <div className="relative h-[300px] md:h-[400px] bg-black border-t-4 border-b-4 border-primary">
-        <Image src="/person-doing-functional-training-exercise-in-moder.jpg" alt="Training in action" fill className="object-cover" />
-      </div>
+      <ImageCarousel />
     </section>
   )
 }
