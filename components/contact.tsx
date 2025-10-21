@@ -21,7 +21,7 @@ export function Contact() {
           </a>
         </div>
         <div className="text-center mt-6 text-black text-sm">
-          <p>FTC 2017 - Adriano</p>
+          <p>FTC 2025 - Adriano</p>
         </div>
       </div>
     </section>
