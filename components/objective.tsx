@@ -31,6 +31,7 @@ export function Objective() {
             title="FTC Adriano Location"
           />
         </div>
+        <div className="h-2 bg-primary mt-16" />
       </div>
     </section>
   )
