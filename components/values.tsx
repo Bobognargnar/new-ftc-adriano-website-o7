@@ -1,4 +1,5 @@
 import Image from "next/image"
+import React from "react"
 
 export function Values() {
   const values = [
@@ -24,8 +25,8 @@ export function Values() {
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-0">
           {values.map((value, index) => (
-            <>
-              <div key={index} className="flex flex-col items-center md:px-8 lg:px-12">
+            <React.Fragment key={index}>
+              <div className="flex flex-col items-center md:px-8 lg:px-12">
                 <Image
                   src={value.svg || "/placeholder.svg"}
                   alt={value.alt}
@@ -36,7 +37,7 @@ export function Values() {
                 <h3 className="text-black font-heading text-4xl mt-6">{value.title}</h3>
               </div>
               {index < values.length - 1 && <div className="w-32 h-1 md:w-1 md:h-64 bg-black" />}
-            </>
+            </React.Fragment>
           ))}
         </div>
       </div>

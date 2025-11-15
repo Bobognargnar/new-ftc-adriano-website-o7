@@ -4,8 +4,9 @@ import { useState, useEffect } from "react"
 import Image from "next/image"
 
 const images = [
-  { src: "/DSC_6330.jpg", alt: "Personal training session at FTC" },
-  { src: "/DSC_6378.jpg", alt: "Strength training at FTC" },
+  { src: "/new_4.jpg", alt: "" },
+  { src: "/new_9.jpg", alt: "" },
+  { src: "/new_13.jpg", alt: "" },
 ]
 
 export function ImageCarousel() {
@@ -20,7 +21,7 @@ export function ImageCarousel() {
   }, [])
 
   return (
-    <div className="relative h-[300px] md:h-[400px] bg-black border-t-4 border-b-4 border-primary overflow-hidden">
+    <div className="relative h-[300px] md:h-[600px] bg-black border-t-4 border-b-4 border-primary overflow-hidden">
       {images.map((image, index) => (
         <div
           key={image.src}

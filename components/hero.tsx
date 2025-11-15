@@ -10,7 +10,7 @@ export function Hero() {
       {/* Hero image */}
       <div className="relative h-[400px] md:h-[500px] bg-black">
         <Image
-          src="/fitness-training-center-gym-interior-with-people-t.jpg"
+          src="/new_1.jpg"
           alt="FTC Training Center"
           fill
           className="object-cover opacity-80"
