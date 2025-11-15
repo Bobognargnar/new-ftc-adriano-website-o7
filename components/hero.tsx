@@ -29,16 +29,16 @@ export function Hero() {
       <div className="bg-black text-white py-12 md:py-16 px-4">
         <div className="max-w-4xl mx-auto text-center">
           
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
-          <span className="block">NEL QUARTIERE ADRIANO NASCE </span>
+          <h2 className="text-2xl md:text-4xl font-bold mb-4">
+          <span className="block">NEL QUARTIERE ADRIANO</span>
           </h2>
-          <h2 className="text-4xl md:text-7xl font-bold mb-4">
+          <h2 className="text-6xl md:text-9xl font-bold mb-4">
             <span className="text-primary">FTC</span>
           </h2>
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
+          <h2 className="text-2xl md:text-4xl font-bold mb-4">
             <span className="text-primary">LA PRIMA BOUTIQUE</span>
           </h2>
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
+          <h2 className="text-2xl md:text-4xl font-bold mb-4">
           <span className="block">CHE MODELLA IL TUO CORPO IN MODO LIBERO.</span>
           </h2>
         </div>
