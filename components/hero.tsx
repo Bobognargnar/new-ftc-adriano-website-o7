@@ -28,7 +28,7 @@ export function Hero() {
             />
           </div>
           <h2 className="text-2xl md:text-4xl font-bold mb-4">
-            <span className="text-primary">LA PRIMA BOUTIQUE</span>
+            <span className="text-primary">LA PRIMA PALESTRA BOUTIQUE</span>
           </h2>
           <h2 className="text-2xl md:text-4xl font-bold mb-4">
             <span className="block">CHE MODELLA IL TUO CORPO IN MODO LIBERO.</span>
