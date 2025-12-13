@@ -12,7 +12,7 @@ const magmawave = Bebas_Neue({
 })
 
 export const metadata: Metadata = {
-  title: "FTC Adriano – Functional Training Cross",
+  title: "FTC Adriano – Functional Training Center",
   description: "Nel quartiere Adriano nasce FTC, la prima boutique che modella il tuo corpo in modo libero. Functional Training Center con teaching trainer qualificati.",
   keywords: ["FTC Adriano", "Functional Training", "Cross Training", "Milano", "Quartiere Adriano", "Palestra", "Allenamento funzionale", "Corpo libero"],
   authors: [{ name: "FTC Adriano" }],
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "FTC Adriano – Functional Training Cross",
+    title: "FTC Adriano – Functional Training Center",
     description: "La prima boutique che modella il tuo corpo in modo libero nel quartiere Adriano di Milano",
     url: "https://ftcadriano.it",
     siteName: "FTC Adriano",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FTC Adriano – Functional Training Cross",
+    title: "FTC Adriano – Functional Training Center",
     description: "La prima boutique che modella il tuo corpo in modo libero",
     images: ["/cropped-favicon-ftc-270x270.png"],
   },
