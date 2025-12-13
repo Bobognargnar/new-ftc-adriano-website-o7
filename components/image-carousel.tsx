@@ -7,6 +7,7 @@ const images = [
   { src: "/new_4.jpg", alt: "" },
   { src: "/new_9.jpg", alt: "" },
   { src: "/new_13.jpg", alt: "" },
+  { src: "/training.jpg", alt: "" }
 ]
 
 export function ImageCarousel() {
