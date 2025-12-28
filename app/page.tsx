@@ -1,8 +1,8 @@
 import { Hero } from "@/components/hero"
 import { About } from "@/components/about"
 import { Values } from "@/components/values"
-import { Objective } from "@/components/objective"
 import { Method } from "@/components/method"
+import { CallToAction } from "@/components/call-to-action"
 import { Map } from "@/components/map"
 import { Contact } from "@/components/contact"
 
@@ -11,8 +11,8 @@ export default function Home() {
     <main className="min-h-screen">
       <Hero />
       <About />
+      <CallToAction />
       <Values />
-      <Objective />
       <Method />
       <Map />
       <Contact />

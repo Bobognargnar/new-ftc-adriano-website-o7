@@ -8,7 +8,10 @@ export function About() {
           FTC Adriano è un functional training club, non la solita sala pesi. Lavoriamo in slot assistiti con coach sempre presenti, gruppi piccoli e capienza controllata (max 12). Ogni persona entra con un percorso chiaro, sicuro e misurabile.
           </p>
           <p className="font-bold" style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}>
-          FTC Adriano è pensato per chi cerca un ambiente professionale, ordinato e focalizzato sui risultati, senza rinunciare a un clima umano e motivante. Qui l’allenamento non è un’esperienza solitaria, ma un lavoro condiviso, fatto con competenza, metodo e rispetto per le persone.
+          Il nostro obiettivo è portarti a una forza utile, una postura più stabile e un corpo che si muove meglio nella vita reale. Lo facciamo con esercizi essenziali, progressioni semplici e un metodo che privilegia qualità, controllo e continuità.
+          </p>
+          <p className="font-bold" style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}>
+          L'esperienza FTC è pensata per principianti, intermedi e rientri dopo stop ed infortuni, dai 15 ai 80 anni.
           </p>
         </div>
       </div>
