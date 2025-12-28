@@ -16,10 +16,7 @@ export function Method() {
         {/* White text */}
         <div className="space-y-4 max-w-4xl mx-auto mb-8 flex flex-col items-center">
         <p  className="font-bold" style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}>
-          COLLOQUIO IN SEDE + TEST ANAMNESTICO E VALUTAZIONE FUNZIONALE.
-        </p>
-        <p  className="font-bold" style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}>
-          DEFINIZIONE OBIETTIVI + PIANIFICAZIONE DEL PERCORSO PERSONALIZZATO.
+        Vuoi capire da dove partire? Prenota l’ingresso guidato e costruiamo il tuo percorso.
         </p>
         </div>
 

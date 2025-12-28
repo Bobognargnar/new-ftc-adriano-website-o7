@@ -5,13 +5,10 @@ export function About() {
         <h2 className="text-4xl md:text-5xl font-bold text-center mb-8 text-primary">CHI SIAMO</h2>
         <div className="space-y-4 text-sm md:text-base leading-relaxed text-justify max-w-4xl mx-auto mb-8">
           <p className="font-bold" style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}>
-            Fin dall'antica Grecia si riconosceva l'importanza di un fisico allenato, capace di affrontare la vita quotidiana attraverso il movimento naturale e a corpo libero. Una lezione spesso dimenticata nel tempo.
+          FTC Adriano è un functional training club, non la solita sala pesi. Lavoriamo in slot assistiti con coach sempre presenti, gruppi piccoli e capienza controllata (max 12). Ogni persona entra con un percorso chiaro, sicuro e misurabile.
           </p>
           <p className="font-bold" style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}>
-            Oggi, in un'epoca in cui muoversi è più svago che necessità, è essenziale riscoprire il vero allenamento funzionale: semplice, mirato e centrato sul corpo.
-          </p>
-          <p className="font-bold" style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}>
-            Da questa idea nasce FTC: non una semplice palestra, ma uno spazio dedicato al functional training e all'allenamento libero.
+          FTC Adriano è pensato per chi cerca un ambiente professionale, ordinato e focalizzato sui risultati, senza rinunciare a un clima umano e motivante. Qui l’allenamento non è un’esperienza solitaria, ma un lavoro condiviso, fatto con competenza, metodo e rispetto per le persone.
           </p>
         </div>
       </div>
