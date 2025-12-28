@@ -1,4 +1,3 @@
-import Image from "next/image"
 export function Method() {
   return (
     <div>
@@ -26,37 +25,6 @@ export function Method() {
               ))}
             </div>
             {/* End of Bullet points */}
-
-            <div className="space-y-4 text-sm md:text-base leading-relaxed text-justify max-w-4xl mx-auto mb-12"></div>
-
-            {/* Three cards layout */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-16 max-w-4xl mx-auto">
-              {[
-                { title: "Postura e controllo del core", image: "/plank.svg" },
-                { title: "Forza funzionale e resilienza articolare", image: "/squat.svg" },
-                { title: "Cross training e condizionamento guidato", image: "/run.svg" },
-              ].map((item, index) => (
-                <div key={index} className="flex flex-col items-center max-w-[200px] mx-auto">
-                  {/* Image placeholder - replace src with actual image */}
-                  <div className="relative w-full aspect-square rounded-xl overflow-hidden bg-primary border-2 border-primary">
-                    <Image
-                      src={item.image}
-                      alt={item.title}
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  {/* Title below image */}
-                  <p 
-                    className="font-bold text-base md:text-lg text-center mt-4" 
-                    style={{ fontFamily: 'Calibri, sans-serif' }}
-                  >
-                    {item.title}
-                  </p>
-                </div>
-              ))}
-            </div>
-            {/* End of Three cards layout */}
 
           </div>
         </div>
