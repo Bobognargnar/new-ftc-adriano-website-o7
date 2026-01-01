@@ -12,7 +12,7 @@ export function Objective() {
         </p>
         <div className="space-y-4 text-sm md:text-base leading-relaxed text-justify max-w-4xl mx-auto mb-12"></div>
         <p className="font-bold" style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}>
-        L'esperienza FTC è pensata per principianti, intermendi e rientri dopo stop ed infortuni, dai 15 ai 80 anni.
+        L'esperienza FTC è pensata per principianti, intermedi e avanzati, e rientri dopo stop ed infortuni, dai 15 ai 80 anni.
         </p>
         </div>
       </div>
