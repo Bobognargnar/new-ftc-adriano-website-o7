@@ -17,7 +17,7 @@ export function Contact() {
             className="flex items-center gap-3 text-black hover:opacity-80 transition-opacity"
           >
             <Mail className="w-5 h-5" />
-            <span className="font-semibold">adrianoftc@gmail.com</span>
+            <span className="font-semibold">infoftcadriano@gmail.com</span>
           </a>
         </div>
         <div className="text-center mt-6 text-black text-sm">
