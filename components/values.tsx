@@ -1,45 +1,30 @@
 import Image from "next/image"
-import React from "react"
+
+const values = [
+  { svg: "/forza.svg", title: "Forza" },
+  { svg: "/tenacia.svg", title: "Tenacia" },
+  { svg: "/costanza.svg", title: "Costanza" },
+]
 
 export function Values() {
-  const values = [
-    {
-      svg: "/forza.svg",
-      alt: "Icona Forza",
-      title: "FORZA",
-    },
-    {
-      svg: "/tenacia.svg",
-      alt: "Icona Tenacia",
-      title: "TENACIA",
-    },
-    {
-      svg: "/costanza.svg",
-      alt: "Icona Costanza",
-      title: "COSTANZA",
-    },
-  ]
-
   return (
-    <section className="bg-primary py-8 md:py-16 px-2 md:px-4">
-      <div className="max-w-6xl mx-auto">
-        <div className="flex flex-row items-center justify-center gap-0">
-          {values.map((value, index) => (
-            <React.Fragment key={index}>
-              <div className="flex flex-col items-center px-2 md:px-8 lg:px-12">
-                <Image
-                  src={value.svg || "/placeholder.svg"}
-                  alt={value.alt}
-                  width={300}
-                  height={300}
-                  className="w-16 md:w-full md:max-w-xs"
-                />
-                <h3 className="text-black font-heading text-lg md:text-4xl mt-2 md:mt-6">{value.title}</h3>
-              </div>
-              {index < values.length - 1 && <div className="w-[2px] h-20 md:w-1 md:h-64 bg-black" />}
-            </React.Fragment>
-          ))}
-        </div>
+    <section className="border-y border-white/10 bg-black px-5 py-14 sm:px-8 md:py-20 lg:px-12">
+      <div className="mx-auto grid w-full max-w-6xl grid-cols-3 divide-x divide-white/10">
+        {values.map((value) => (
+          <div key={value.title} className="flex flex-col items-center px-2 text-center sm:px-8">
+            <Image
+              src={value.svg}
+              alt=""
+              aria-hidden="true"
+              width={300}
+              height={180}
+              className="icon-accent h-12 w-auto object-contain md:h-20"
+            />
+            <h3 className="mt-4 font-heading text-lg tracking-[0.18em] uppercase md:mt-7 md:text-3xl md:tracking-[0.24em]">
+              {value.title}
+            </h3>
+          </div>
+        ))}
       </div>
     </section>
   )

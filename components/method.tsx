@@ -1,4 +1,4 @@
-import { Section, Body } from "./section"
+import { Section } from "./section"
 import { BookTestButton } from "./cta-buttons"
 
 const steps = [
@@ -31,26 +31,29 @@ const steps = [
 
 export function Method() {
   return (
-    <Section id="metodo-ftc" title="IL METODO FTC">
-      <Body className="mx-auto mb-10 max-w-3xl text-center">
-        Cinque fasi, sempre nello stesso ordine. È quello che trasforma un abbonamento in un percorso.
-      </Body>
-
-      <ol className="mx-auto max-w-4xl space-y-6">
+    <Section
+      id="metodo-ftc"
+      index="02"
+      eyebrow="Il metodo FTC"
+      title="Cinque fasi, sempre in quest'ordine"
+      lead="È quello che trasforma un abbonamento in un percorso."
+    >
+      <ol className="border-t border-white/10">
         {steps.map((item) => (
-          <li key={item.step} className="flex gap-5">
-            <span className="w-14 shrink-0 font-heading text-4xl leading-none text-primary tabular-nums md:w-20 md:text-5xl">{item.step}</span>
-            <div className="border-l-2 border-primary/40 pl-5">
-              <h3 className="mb-1 font-heading text-2xl text-white md:text-3xl">{item.title}</h3>
-              <Body className="text-white/90">{item.text}</Body>
-            </div>
+          <li
+            key={item.step}
+            className="group grid gap-x-8 gap-y-3 border-b border-white/10 py-8 md:grid-cols-[5rem_minmax(0,18rem)_1fr] md:items-baseline md:py-10"
+          >
+            <span className="font-heading text-3xl leading-none text-primary tabular-nums md:text-4xl">
+              {item.step}
+            </span>
+            <h3 className="font-heading text-2xl leading-tight uppercase md:text-[1.75rem]">{item.title}</h3>
+            <p className="max-w-2xl text-base leading-relaxed text-white/65">{item.text}</p>
           </li>
         ))}
       </ol>
 
-      <div className="mt-12 flex justify-center">
-        <BookTestButton />
-      </div>
+      <BookTestButton className="mt-12" />
     </Section>
   )
 }

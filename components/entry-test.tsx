@@ -1,44 +1,65 @@
-import { Body } from "./section"
-import { WhatsAppButton, WhatsAppIcon } from "./cta-buttons"
+import { WhatsAppIcon } from "./cta-buttons"
 import { site, whatsappTestLink } from "@/lib/site"
 
+const flow = ["Contatto", "Test di Ingresso", "Valutazione", "Proposta del percorso", "Eventuale iscrizione"]
+
+/**
+ * Unico blocco giallo della pagina: è la CTA principale del sito,
+ * e l'inversione di colore la rende il punto di arrivo naturale.
+ */
 export function EntryTest() {
   return (
-    <section id="test-di-ingresso" className="scroll-mt-8 border-t-4 border-b-4 border-primary bg-black px-4 py-16 text-white">
-      <div className="mx-auto max-w-4xl">
-        <h2 className="text-center font-heading text-3xl leading-tight text-primary md:text-5xl">
-          IL PRIMO PASSO NON È L&rsquo;ABBONAMENTO
-        </h2>
-        <p className="mt-2 text-center font-heading text-2xl md:text-3xl">È capire come devi allenarti.</p>
+    <section id="test-di-ingresso" className="scroll-mt-20 bg-primary px-5 py-20 text-black sm:px-8 md:py-28 lg:px-12">
+      <div className="mx-auto w-full max-w-6xl">
+        <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
+          <div className="border-t border-black/15 pt-7">
+            <div className="flex items-center gap-3 text-[11px] font-semibold tracking-[0.28em] uppercase">
+              <span>05</span>
+              <span className="h-px w-8 bg-black/30" />
+              <span className="text-black/60">Il primo passo</span>
+            </div>
 
-        <div className="mx-auto mt-8 max-w-3xl space-y-4">
-          <Body>
-            Prima di iniziare un percorso FTC effettuo un Test di Ingresso individuale per valutare situazione
-            iniziale, esperienza, obiettivi, capacità di movimento ed eventuali limitazioni. Solo dopo questa fase
-            viene definito il percorso più adatto.
-          </Body>
-          <Body className="text-white/80">
-            Il percorso è sempre lo stesso: contatto → Test di Ingresso → valutazione → proposta del percorso →
-            eventuale iscrizione.
-          </Body>
-        </div>
+            <h2 className="mt-5 font-heading text-[2.15rem] leading-[0.95] uppercase sm:text-5xl lg:text-6xl">
+              Il primo passo non è l&rsquo;abbonamento.
+              <span className="block text-black/55">È capire come devi allenarti.</span>
+            </h2>
 
-        <div className="mx-auto mt-10 max-w-md rounded-2xl border-2 border-primary p-8 text-center">
-          <p className="font-heading text-2xl text-white md:text-3xl">TEST DI INGRESSO FTC</p>
-          <p className="my-4 font-heading text-6xl text-primary md:text-7xl">{site.entryTestPrice} €</p>
-          <a
-            href={whatsappTestLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex w-full items-center justify-center gap-3 rounded-full bg-primary px-8 py-4 font-heading text-xl text-black transition-transform hover:scale-105"
-          >
-            <WhatsAppIcon className="h-6 w-6" />
-            PRENOTA IL TEST
-          </a>
-        </div>
+            <p className="mt-6 max-w-xl text-base leading-relaxed text-black/75 sm:text-lg">
+              Prima di iniziare un percorso FTC effettuo un Test di Ingresso individuale per valutare situazione
+              iniziale, esperienza, obiettivi, capacità di movimento ed eventuali limitazioni. Solo dopo questa fase
+              viene definito il percorso più adatto.
+            </p>
 
-        <div className="mt-8 flex justify-center">
-          <WhatsAppButton />
+            <ol className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-2 text-[11px] font-semibold tracking-[0.18em] uppercase">
+              {flow.map((phase, index) => (
+                <li key={phase} className="flex items-center gap-3">
+                  <span className={index === 1 ? "bg-black px-2.5 py-1.5 text-primary" : "text-black/60"}>{phase}</span>
+                  {index < flow.length - 1 && <span className="text-black/35" aria-hidden="true">→</span>}
+                </li>
+              ))}
+            </ol>
+          </div>
+
+          {/* Scheda prezzo: bordo netto, nessun raggio. */}
+          <div className="flex flex-col justify-between border border-black/20 bg-primary p-8 lg:p-10">
+            <div>
+              <p className="text-[11px] font-semibold tracking-[0.28em] uppercase">Test di ingresso FTC</p>
+              <p className="mt-6 font-heading text-[5.5rem] leading-[0.85] lg:text-[7rem]">{site.entryTestPrice} €</p>
+              <p className="mt-6 border-t border-black/20 pt-5 text-[15px] leading-relaxed text-black/70">
+                Sessione individuale di valutazione. Non è una prova gratuita e non impegna all&rsquo;iscrizione.
+              </p>
+            </div>
+
+            <a
+              href={whatsappTestLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex items-center justify-center gap-2.5 bg-black px-7 py-4 text-[13px] font-semibold tracking-[0.16em] text-primary uppercase transition-colors hover:bg-black/85"
+            >
+              <WhatsAppIcon className="h-[18px] w-[18px]" />
+              Prenota il test
+            </a>
+          </div>
         </div>
       </div>
     </section>

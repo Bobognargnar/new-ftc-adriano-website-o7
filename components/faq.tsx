@@ -49,22 +49,20 @@ export const faqs: { q: string; a: string }[] = [
 
 export function Faq() {
   return (
-    <Section id="faq" title="DOMANDE FREQUENTI">
-      <div className="mx-auto max-w-3xl divide-y divide-primary/30 border-t border-b border-primary/30">
+    <Section id="faq" index="08" eyebrow="FAQ" title="Le domande che ricevo davvero" tone="shade">
+      <div className="border-t border-white/10">
         {faqs.map((faq) => (
-          <details key={faq.q} className="group py-5">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-heading text-xl text-white transition-colors hover:text-primary md:text-2xl">
-              <h3 className="font-heading">{faq.q}</h3>
-              <span className="shrink-0 text-primary transition-transform group-open:rotate-45" aria-hidden="true">
+          <details key={faq.q} className="group border-b border-white/10">
+            <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6 transition-colors hover:text-primary">
+              <h3 className="font-heading text-xl leading-tight uppercase md:text-2xl">{faq.q}</h3>
+              <span
+                className="mt-1 shrink-0 text-2xl leading-none font-light text-primary transition-transform duration-200 group-open:rotate-45"
+                aria-hidden="true"
+              >
                 +
               </span>
             </summary>
-            <p
-              className="mt-3 text-base leading-relaxed text-white/90 md:text-lg"
-              style={{ fontFamily: "Helvetica, Arial, sans-serif" }}
-            >
-              {faq.a}
-            </p>
+            <p className="max-w-3xl pb-7 text-base leading-relaxed text-white/65">{faq.a}</p>
           </details>
         ))}
       </div>

@@ -1,4 +1,4 @@
-import { Section, Body } from "./section"
+import { Section } from "./section"
 
 // ⚠️ DA COMPLETARE: sostituire con le recensioni REALI (Google / Facebook).
 // Privilegiare quelle che parlano di attenzione individuale, programmazione,
@@ -13,14 +13,23 @@ export function Reviews() {
   if (reviews.length === 0) return null
 
   return (
-    <Section id="recensioni" title="PERCHÉ CHI SI ALLENA DA FTC RIMANE">
-      <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+    <Section
+      id="recensioni"
+      index="06"
+      eyebrow="Recensioni"
+      title="Perché chi si allena da FTC rimane"
+    >
+      <div className="grid border-t border-white/10 md:grid-cols-2">
         {reviews.map((review) => (
-          <figure key={review.author} className="rounded-lg border border-primary/40 p-6">
-            <Body className="text-white/90">&ldquo;{review.text}&rdquo;</Body>
-            <figcaption className="mt-4 font-heading text-lg text-primary">
-              {review.author}
-              {review.source && <span className="ml-2 text-sm text-white/60">{review.source}</span>}
+          <figure
+            key={review.author}
+            className="border-b border-white/10 py-8 md:px-8 md:py-10 md:even:border-l md:even:border-l-white/10"
+          >
+            <blockquote className="text-lg leading-relaxed text-white/80">&ldquo;{review.text}&rdquo;</blockquote>
+            <figcaption className="mt-5 flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] uppercase">
+              <span className="h-px w-6 bg-primary" />
+              <span className="text-primary">{review.author}</span>
+              {review.source && <span className="text-white/35">{review.source}</span>}
             </figcaption>
           </figure>
         ))}

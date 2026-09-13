@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { ArrowRight } from "lucide-react"
 import { site, whatsappTestLink } from "@/lib/site"
 
 function WhatsAppIcon({ className }: { className?: string }) {
@@ -9,38 +10,46 @@ function WhatsAppIcon({ className }: { className?: string }) {
   )
 }
 
-/** CTA primaria: il Test di Ingresso è la porta d'ingresso del sito. */
-export function BookTestButton({ className = "" }: { className?: string }) {
+/** Rettangoli netti, nessun raggio: è la regola del nuovo look. */
+const base =
+  "group inline-flex items-center justify-center gap-2.5 px-7 py-4 text-[13px] font-semibold uppercase tracking-[0.16em] transition-colors duration-200"
+
+export function BookTestButton({ className = "", compact = false }: { className?: string; compact?: boolean }) {
   return (
     <Link
       href="#test-di-ingresso"
-      className={`inline-flex items-center justify-center rounded-full bg-primary px-8 py-4 text-center font-heading text-xl text-black transition-transform hover:scale-105 ${className}`}
+      className={`${base} bg-primary text-black hover:bg-white ${compact ? "px-4 py-2.5 text-[11px] tracking-[0.12em]" : ""} ${className}`}
     >
-      PRENOTA IL TEST DI INGRESSO – {site.entryTestPrice} €
+      {compact ? (
+        <>Test di ingresso {site.entryTestPrice} €</>
+      ) : (
+        <>
+          Prenota il test di ingresso – {site.entryTestPrice} €
+          <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" />
+        </>
+      )}
     </Link>
   )
 }
 
-/** CTA secondaria. */
-export function WhatsAppButton({ className = "" }: { className?: string }) {
+export function WhatsAppButton({ className = "", onDark = true }: { className?: string; onDark?: boolean }) {
+  const skin = onDark
+    ? "border border-white/25 text-white hover:border-primary hover:text-primary"
+    : "border border-black/30 text-black hover:border-black hover:bg-black hover:text-primary"
+
   return (
-    <a
-      href={whatsappTestLink}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={`inline-flex items-center justify-center gap-3 rounded-full border-2 border-primary px-8 py-4 font-heading text-xl text-primary transition-colors hover:bg-primary hover:text-black ${className}`}
-    >
-      <WhatsAppIcon className="h-6 w-6" />
-      CONTATTAMI SU WHATSAPP
+    <a href={whatsappTestLink} target="_blank" rel="noopener noreferrer" className={`${base} ${skin} ${className}`}>
+      <WhatsAppIcon className="h-[18px] w-[18px]" />
+      Contattami su WhatsApp
     </a>
   )
 }
 
-export function CtaPair({ className = "" }: { className?: string }) {
+export function CtaPair({ className = "", onDark = true }: { className?: string; onDark?: boolean }) {
   return (
-    <div className={`flex flex-col items-center justify-center gap-4 sm:flex-row ${className}`}>
+    <div className={`flex flex-col gap-3 sm:flex-row ${className}`}>
       <BookTestButton />
-      <WhatsAppButton />
+      <WhatsAppButton onDark={onDark} />
     </div>
   )
 }

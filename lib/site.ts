@@ -14,6 +14,9 @@ export const site = {
   whatsapp: "https://wa.me/393517814326",
   email: "adrianoftc@gmail.com",
   url: "https://ftcadriano.it",
+  // Logo: unico punto da aggiornare quando arriva la versione definitiva.
+  // Sostituire il file in /public e, se cambia nome, questo valore.
+  logo: "/cropped-favicon-ftc-270x270.png",
   maxCapacity: 12,
   entryTestPrice: 35,
 } as const
