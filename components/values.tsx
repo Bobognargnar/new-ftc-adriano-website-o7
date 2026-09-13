@@ -5,17 +5,17 @@ export function Values() {
   const values = [
     {
       svg: "/forza.svg",
-      alt: "Forza",
+      alt: "Icona Forza",
       title: "FORZA",
     },
     {
       svg: "/tenacia.svg",
-      alt: "Tenacia",
+      alt: "Icona Tenacia",
       title: "TENACIA",
     },
     {
       svg: "/costanza.svg",
-      alt: "Costanza",
+      alt: "Icona Costanza",
       title: "COSTANZA",
     },
   ]

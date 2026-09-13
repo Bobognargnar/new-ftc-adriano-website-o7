@@ -5,17 +5,17 @@ export function Services() {
   const services = [
     {
       image: "/plank.svg",
-      alt: "Postura",
+      alt: "Esercizio di plank per postura e controllo del core",
       title: "Postura e controllo del core",
     },
     {
       image: "/squat.svg",
-      alt: "Forza",
+      alt: "Squat: forza funzionale e resilienza articolare",
       title: "Forza funzionale e resilienza articolare",
     },
     {
       image: "/run.svg",
-      alt: "Cross training",
+      alt: "Corsa: condizionamento guidato in sala",
       title: "Cross training e condizionamento guidato",
     },
   ]
