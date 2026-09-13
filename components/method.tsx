@@ -13,7 +13,7 @@ export function Method() {
                 "Intake serio: anamnesi + test funzionali.",
                 "Programmazione su misura: full-body con progressioni settimanali, nessuna scheda 'copia/incolla'.",
                 "Coach al fianco: correzioni tecniche in tempo reale, sicurezza prima di tutto.",
-                "Accesso alla sala: slot assistiti con max 12/14 persone, prenotazione obbligatoria per mantenere massima qualità dell'allenamento.",
+                "Accesso alla sala: slot assistiti con max 12 persone, prenotazione obbligatoria per mantenere massima qualità dell'allenamento.",
                 "Misurazioni chiare: obiettivi, tappe e controlli periodici. Niente slogan, solo dati e risultati.",
               ].map((point, index) => (
                 <div key={index} className="flex items-baseline gap-3 w-full max-w-3xl">

@@ -42,7 +42,7 @@ export function CallToAction() {
             className="flex items-center gap-3 hover:text-primary transition-colors"
           >
             <Phone className="w-5 h-5" />
-            <span className="font-semibold">+39 351 979 4326</span>
+            <span className="font-semibold">+39 351 781 4326</span>
           </a>
           <a
             href="mailto:adrianoftc@gmail.com"
