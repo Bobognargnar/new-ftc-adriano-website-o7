@@ -39,7 +39,7 @@ export function Method() {
       <ol className="mx-auto max-w-4xl space-y-6">
         {steps.map((item) => (
           <li key={item.step} className="flex gap-5">
-            <span className="font-heading text-4xl leading-none text-primary md:text-5xl">{item.step}</span>
+            <span className="w-14 shrink-0 font-heading text-4xl leading-none text-primary tabular-nums md:w-20 md:text-5xl">{item.step}</span>
             <div className="border-l-2 border-primary/40 pl-5">
               <h3 className="mb-1 font-heading text-2xl text-white md:text-3xl">{item.title}</h3>
               <Body className="text-white/90">{item.text}</Body>
