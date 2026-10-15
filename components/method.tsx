@@ -5,27 +5,27 @@ const steps = [
   {
     step: "01",
     title: "Valutazione iniziale",
-    text: "Test di Ingresso individuale: situazione di partenza, esperienza, obiettivi, capacità di movimento ed eventuali limitazioni.",
+    text: "Situazione di partenza, esperienza, obiettivi, capacità di movimento ed eventuali limitazioni.",
   },
   {
     step: "02",
     title: "Programmazione individuale",
-    text: "Il workout viene costruito sulla situazione iniziale, sugli obiettivi e sulle capacità della persona.",
+    text: "Il workout viene costruito sul livello iniziale, sugli obiettivi e sulla reale capacità della persona.",
   },
   {
     step: "03",
     title: "Insegnamento degli esercizi",
-    text: "Ogni esercizio viene spiegato e insegnato. Sai cosa stai facendo, perché lo fai e come eseguirlo.",
+    text: "Gli esercizi vengono spiegati e corretti fino a raggiungere un'esecuzione sufficientemente autonoma.",
   },
   {
     step: "04",
     title: "Supervisione in sala",
-    text: "Durante le fasce assistite controllo l'esecuzione e intervengo quando necessario, senza lasciarti solo.",
+    text: "Durante le fasce assistite viene mantenuto un controllo professionale e si interviene quando necessario.",
   },
   {
     step: "05",
     title: "Progressione nel tempo",
-    text: "Esercizi, carichi, volume e progressioni vengono adattati nel tempo sulla base dell'evoluzione del percorso.",
+    text: "Carichi, volume, esercizi e progressioni vengono adattati in base all'evoluzione del percorso.",
   },
 ]
 
@@ -36,24 +36,23 @@ export function Method() {
       index="02"
       eyebrow="Il metodo FTC"
       title="Cinque fasi, sempre in quest'ordine"
-      lead="È quello che trasforma un abbonamento in un percorso."
     >
       <ol className="border-t border-white/10">
         {steps.map((item) => (
           <li
             key={item.step}
-            className="group grid gap-x-8 gap-y-3 border-b border-white/10 py-8 md:grid-cols-[5rem_minmax(0,18rem)_1fr] md:items-baseline md:py-10"
+            className="group grid grid-cols-[2.75rem_1fr] items-baseline gap-x-3 gap-y-2 border-b border-white/10 py-5 md:grid-cols-[5rem_minmax(0,18rem)_1fr] md:gap-x-8 md:py-9"
           >
-            <span className="font-heading text-3xl leading-none text-primary tabular-nums md:text-4xl">
+            <span className="font-heading text-2xl leading-none text-primary tabular-nums md:text-4xl">
               {item.step}
             </span>
             <h3 className="font-heading text-2xl leading-tight uppercase md:text-[1.75rem]">{item.title}</h3>
-            <p className="max-w-2xl text-base leading-relaxed text-white/65">{item.text}</p>
+            <p className="col-start-2 max-w-2xl text-base leading-relaxed text-white/65 md:col-start-auto">{item.text}</p>
           </li>
         ))}
       </ol>
 
-      <BookTestButton className="mt-12" />
+      <BookTestButton className="mt-10 md:mt-12" />
     </Section>
   )
 }

@@ -1,11 +1,9 @@
 import Image from "next/image"
-import { Phone, Mail } from "lucide-react"
 import { CtaPair } from "./cta-buttons"
-import { site } from "@/lib/site"
 
 export function CallToAction() {
   return (
-    <section id="contatti" className="relative isolate scroll-mt-20 overflow-hidden px-5 py-24 sm:px-8 md:py-32 lg:px-12">
+    <section id="contatti" className="relative isolate scroll-mt-20 overflow-hidden px-5 py-14 sm:px-8 md:py-28 lg:px-12">
       <Image
         src="/new_4.jpg"
         alt=""
@@ -31,17 +29,6 @@ export function CallToAction() {
         </p>
 
         <CtaPair className="mt-9" />
-
-        <div className="mt-12 flex flex-col gap-5 border-t border-white/15 pt-8 sm:flex-row sm:gap-12">
-          <a href={site.phoneHref} className="flex items-center gap-3 transition-colors hover:text-primary">
-            <Phone className="h-[18px] w-[18px] text-primary" aria-hidden="true" />
-            <span className="text-lg">{site.phoneDisplay}</span>
-          </a>
-          <a href={`mailto:${site.email}`} className="flex items-center gap-3 transition-colors hover:text-primary">
-            <Mail className="h-[18px] w-[18px] text-primary" aria-hidden="true" />
-            <span className="text-lg">{site.email}</span>
-          </a>
-        </div>
       </div>
     </section>
   )

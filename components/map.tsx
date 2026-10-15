@@ -3,19 +3,18 @@ import { site } from "@/lib/site"
 
 const details = [
   { label: "Indirizzo", value: `${site.street}, ${site.postalCode} ${site.city}` },
-  { label: "Quartiere", value: site.district },
   { label: "Telefono", value: site.phoneDisplay, href: site.phoneHref },
   { label: "Email", value: site.email, href: `mailto:${site.email}` },
 ]
 
 export function Map() {
   return (
-    <Section id="dove-siamo" index="09" eyebrow="Dove siamo" title="Quartiere Adriano, Milano">
+    <Section id="dove-siamo" index="08" eyebrow="Dove siamo" title="Quartiere Adriano, Milano">
       <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
         <div>
           <address className="border-t border-white/10 not-italic">
             {details.map((detail) => (
-              <div key={detail.label} className="flex flex-col gap-1 border-b border-white/10 py-5">
+              <div key={detail.label} className="flex flex-col gap-1 border-b border-white/10 py-4 md:py-5">
                 <span className="text-[11px] font-semibold tracking-[0.24em] text-white/40 uppercase">
                   {detail.label}
                 </span>
@@ -42,7 +41,7 @@ export function Map() {
           </a>
         </div>
 
-        <div className="relative aspect-[4/3] w-full lg:aspect-auto lg:min-h-[420px]">
+        <div className="relative aspect-[16/10] w-full sm:aspect-[4/3] lg:aspect-auto lg:min-h-[420px]">
           <iframe
             src="https://www.google.com/maps?q=Via%20Emilio%20Lussu%203,%2020128%20Milano&output=embed"
             width="100%"

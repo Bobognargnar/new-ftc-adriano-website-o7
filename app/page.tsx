@@ -1,11 +1,10 @@
 import { SiteHeader } from "@/components/site-header"
 import { Hero } from "@/components/hero"
 import { WhyDifferent } from "@/components/why-different"
-import { Values } from "@/components/values"
 import { Method } from "@/components/method"
 import { ForWho } from "@/components/for-who"
 import { Training } from "@/components/training"
-import { ImageCarousel } from "@/components/image-carousel"
+import { Support } from "@/components/support"
 import { EntryTest } from "@/components/entry-test"
 import { Reviews } from "@/components/reviews"
 import { Team } from "@/components/team"
@@ -21,11 +20,10 @@ export default function Home() {
       <main className="min-h-screen">
         <Hero />
         <WhyDifferent />
-        <Values />
         <Method />
         <ForWho />
         <Training />
-        <ImageCarousel />
+        <Support />
         <EntryTest />
         <Reviews />
         <Team />

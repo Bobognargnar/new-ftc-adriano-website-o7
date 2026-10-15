@@ -53,10 +53,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/cropped-favicon-ftc-270x270.png",
-        width: 270,
-        height: 270,
-        alt: "Logo FTC Adriano",
+        url: site.logoFull.src,
+        width: site.logoFull.width,
+        height: site.logoFull.height,
+        alt: "Logo FTC Adriano Milano",
       },
     ],
   },
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["/cropped-favicon-ftc-270x270.png"],
+    images: [site.logoFull.src],
   },
   robots: {
     index: true,

@@ -10,6 +10,9 @@ function WhatsAppIcon({ className }: { className?: string }) {
   )
 }
 
+/** Dicitura unica della CTA principale, come da brief: non introdurre varianti. */
+export const bookTestLabel = `Prenota il test di ingresso – ${site.entryTestPrice} €`
+
 /** Rettangoli netti, nessun raggio: è la regola del nuovo look. */
 const base =
   "group inline-flex items-center justify-center gap-2.5 px-7 py-4 text-[13px] font-semibold uppercase tracking-[0.16em] transition-colors duration-200"
@@ -21,10 +24,14 @@ export function BookTestButton({ className = "", compact = false }: { className?
       className={`${base} bg-primary text-black hover:bg-white ${compact ? "px-4 py-2.5 text-[11px] tracking-[0.12em]" : ""} ${className}`}
     >
       {compact ? (
-        <>Test di ingresso {site.entryTestPrice} €</>
+        // Su smartphone lo spazio accanto al logo non basta per la dicitura intera.
+        <>
+          <span className="sm:hidden">Prenota il test – {site.entryTestPrice} €</span>
+          <span className="hidden sm:inline">{bookTestLabel}</span>
+        </>
       ) : (
         <>
-          Prenota il test di ingresso – {site.entryTestPrice} €
+          {bookTestLabel}
           <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" />
         </>
       )}
@@ -40,7 +47,7 @@ export function WhatsAppButton({ className = "", onDark = true }: { className?: 
   return (
     <a href={whatsappTestLink} target="_blank" rel="noopener noreferrer" className={`${base} ${skin} ${className}`}>
       <WhatsAppIcon className="h-[18px] w-[18px]" />
-      Contattami su WhatsApp
+      Contattaci su WhatsApp
     </a>
   )
 }

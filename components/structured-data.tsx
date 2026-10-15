@@ -13,7 +13,8 @@ const localBusiness = {
   url: site.url,
   telephone: site.phoneDisplay,
   email: site.email,
-  image: `${site.url}/cropped-favicon-ftc-270x270.png`,
+  logo: `${site.url}${site.logo.src}`,
+  image: `${site.url}${site.logoFull.src}`,
   address: {
     "@type": "PostalAddress",
     streetAddress: site.street,

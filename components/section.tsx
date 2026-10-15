@@ -42,11 +42,11 @@ export function Section({
   return (
     <section
       id={id}
-      className={`scroll-mt-20 px-5 py-20 sm:px-8 md:py-28 lg:px-12 ${toneClass[tone]} ${className}`}
+      className={`scroll-mt-20 px-5 py-14 sm:px-8 md:py-28 lg:px-12 ${toneClass[tone]} ${className}`}
     >
       <div className="mx-auto w-full max-w-6xl">
         {(eyebrow || title || lead) && (
-          <header className={`border-t ${rule} pt-7 ${centered ? "text-center" : ""}`}>
+          <header className={`border-t ${rule} pt-6 md:pt-7 ${centered ? "text-center" : ""}`}>
             {(index || eyebrow) && (
               <div
                 className={`flex items-center gap-3 text-[11px] font-semibold tracking-[0.28em] uppercase ${
@@ -73,7 +73,7 @@ export function Section({
           </header>
         )}
 
-        {children && <div className={eyebrow || title || lead ? "mt-12 md:mt-16" : ""}>{children}</div>}
+        {children && <div className={eyebrow || title || lead ? "mt-8 md:mt-16" : ""}>{children}</div>}
       </div>
     </section>
   )

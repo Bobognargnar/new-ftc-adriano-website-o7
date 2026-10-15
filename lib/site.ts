@@ -12,11 +12,12 @@ export const site = {
   phoneDisplay: "+39 351 781 4326",
   phoneHref: "tel:+393517814326",
   whatsapp: "https://wa.me/393517814326",
-  email: "adrianoftc@gmail.com",
+  email: "info@ftcadriano.it",
   url: "https://ftcadriano.it",
-  // Logo: unico punto da aggiornare quando arriva la versione definitiva.
-  // Sostituire il file in /public e, se cambia nome, questo valore.
-  logo: "/cropped-favicon-ftc-270x270.png",
+  // Logo ufficiale (varianti approvate da FTC, solo rifilato il margine nero).
+  // Non ricostruire né modificare graficamente il marchio.
+  logo: { src: "/logo-ftc-orizzontale.jpg", width: 1410, height: 596 },
+  logoFull: { src: "/logo-ftc-training-club.jpg", width: 1342, height: 779 },
   maxCapacity: 12,
   entryTestPrice: 35,
 } as const

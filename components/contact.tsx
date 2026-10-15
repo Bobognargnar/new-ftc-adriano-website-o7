@@ -4,7 +4,8 @@ import { site } from "@/lib/site"
 const nav = [
   { href: "#metodo-ftc", label: "Metodo" },
   { href: "#per-chi-e-ftc", label: "Per chi è FTC" },
-  { href: "#come-ci-si-allena", label: "Allenamento" },
+  { href: "#come-puoi-allenarti", label: "Allenamento" },
+  { href: "#assistenza-e-autonomia", label: "Assistenza" },
   { href: "#test-di-ingresso", label: "Test di ingresso" },
   { href: "#faq", label: "FAQ" },
   { href: "#dove-siamo", label: "Dove siamo" },
@@ -14,20 +15,18 @@ export function Contact() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="border-t border-white/10 bg-black px-5 py-14 sm:px-8 lg:px-12">
+    <footer className="border-t border-white/10 bg-black px-5 py-12 sm:px-8 md:py-14 lg:px-12">
       <div className="mx-auto w-full max-w-6xl">
         <div className="grid gap-10 md:grid-cols-[1.2fr_1fr] md:gap-16">
           <div>
-            <div className="flex items-center gap-3">
-              <Image
-                src={site.logo}
-                alt={`Logo ${site.name}`}
-                width={80}
-                height={80}
-                className="h-11 w-11 object-contain"
-              />
-              <span className="font-heading text-xl tracking-wide">FTC ADRIANO</span>
-            </div>
+            <Image
+              src={site.logoFull.src}
+              alt={`Logo ${site.name} Milano – Training Club`}
+              width={site.logoFull.width}
+              height={site.logoFull.height}
+              sizes="220px"
+              className="h-auto w-48 md:w-56"
+            />
             <address className="mt-5 text-[15px] leading-relaxed text-white/60 not-italic">
               {site.addressLine}
               <br />
@@ -54,7 +53,7 @@ export function Contact() {
           </nav>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 text-[12px] tracking-[0.1em] text-white/40 uppercase sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-2 border-t border-white/10 pt-6 text-[12px] tracking-[0.1em] text-white/40 uppercase sm:flex-row sm:items-center sm:justify-between">
           <p>
             FTC {year} — Adriano
           </p>
