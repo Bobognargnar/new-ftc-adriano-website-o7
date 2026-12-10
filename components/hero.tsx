@@ -1,42 +1,65 @@
 import Image from "next/image"
-import { ImageCarousel } from "./image-carousel"
+import { CtaPair } from "./cta-buttons"
+import { site } from "@/lib/site"
+
+const facts = [
+  { value: `MAX ${site.maxCapacity}`, label: "persone per fascia" },
+  { value: "5 PILASTRI", label: "del metodo FTC" },
+  { value: "14+", label: "anni, ogni livello" },
+  { value: `${site.entryTestPrice} €`, label: "test di ingresso" },
+]
 
 export function Hero() {
   return (
-    <section className="relative">
-      {/* Yellow top bar */}
-      <div className="h-2 bg-primary" />
+    <section id="top" className="relative isolate">
+      {/* Foto protagonista: occupa quasi tutto lo schermo, il testo ci vive sopra. */}
+      <div className="relative flex items-end md:min-h-[calc(100svh-5rem)]">
+        <Image
+          src="/new_1.jpg"
+          alt="Sala di allenamento di FTC Adriano, palestra boutique nel Quartiere Adriano a Milano"
+          fill
+          priority
+          sizes="100vw"
+          className="-z-10 object-cover"
+        />
+        {/* Gradiente: tiene il testo leggibile senza spegnere la foto. */}
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/70 to-black/25" />
+        <div className="absolute inset-0 -z-10 bg-black/25" />
 
-      {/* Hero image */}
-      <div className="relative h-[200px] md:h-[400px] bg-black">
-        <Image src="/new_1.jpg" alt="FTC Training Center" fill className="object-cover opacity-80" priority />
-      </div>
-
-      {/* Hero text */}
-      <div className="bg-black text-white py-12 md:py-16 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-2xl md:text-4xl font-bold mb-4">
-            <span className="block">NEL QUARTIERE ADRIANO</span>
-          </h2>
-          <div className="flex justify-center mb-4">
-            <Image
-              src="/cropped-favicon-ftc-270x270.png"
-              alt="FTC Logo"
-              width={192}
-              height={192}
-              className="w-48 h-48 md:w-64 md:h-64 object-contain"
-            />
+        <div className="mx-auto w-full max-w-6xl px-5 pt-40 pb-12 sm:px-8 md:pt-24 md:pb-20 lg:px-12">
+          <div className="flex items-center gap-3 text-[11px] font-semibold tracking-[0.28em] text-white/70 uppercase">
+            <span className="h-px w-10 bg-primary" />
+            {site.district} — {site.city}
           </div>
-          <h2 className="text-2xl md:text-4xl font-bold mb-4">
-            <span className="text-primary">LA PRIMA PALESTRA BOUTIQUE</span>
-          </h2>
-          <h2 className="text-2xl md:text-4xl font-bold mb-4">
-            <span className="block">CHE MODELLA IL TUO CORPO IN MODO LIBERO.</span>
-          </h2>
+
+          <h1 className="mt-6 max-w-5xl font-heading text-[2.6rem] leading-[0.92] uppercase sm:text-6xl lg:text-[5.25rem]">
+            <span className="block text-primary">FTC Adriano</span>
+            <span className="block">La palestra boutique dove l&rsquo;allenamento è costruito su di te</span>
+          </h1>
+
+          <p className="mt-7 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
+            Uno studio a capienza controllata, non una palestra ad accesso libero. FTC non vende una scheda: valuta
+            la persona, insegna il programma, costruisce autonomia e continua a far progredire il percorso nel tempo.
+          </p>
+
+          <CtaPair className="mt-9" />
         </div>
       </div>
 
-      <ImageCarousel />
+      {/* Barra dati: linee nette, nessun riquadro. */}
+      <div className="border-y border-white/10 bg-black">
+        <dl className="mx-auto grid max-w-6xl grid-cols-2 sm:grid-cols-4">
+          {facts.map((fact) => (
+            <div
+              key={fact.label}
+              className="border-white/10 px-5 py-4 md:py-7 [&:nth-child(-n+2)]:border-b even:border-l sm:border-b-0 sm:border-l sm:px-8 sm:first:border-l-0 sm:[&:nth-child(-n+2)]:border-b-0 lg:px-10"
+            >
+              <dt className="font-heading text-2xl leading-none text-primary sm:text-3xl lg:text-4xl">{fact.value}</dt>
+              <dd className="mt-2 text-[11px] font-semibold tracking-[0.2em] text-white/45 uppercase">{fact.label}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
     </section>
   )
 }
