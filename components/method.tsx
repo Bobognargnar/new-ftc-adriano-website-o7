@@ -35,7 +35,7 @@ export function Method() {
       id="metodo-ftc"
       index="02"
       eyebrow="Il metodo FTC"
-      title="Cinque fasi, sempre in quest'ordine"
+      title="I 5 pilastri del metodo FTC"
     >
       <ol className="border-t border-white/10">
         {steps.map((item) => (

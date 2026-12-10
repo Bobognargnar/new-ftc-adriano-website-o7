@@ -4,7 +4,7 @@ import { site } from "@/lib/site"
 
 const facts = [
   { value: `MAX ${site.maxCapacity}`, label: "persone per fascia" },
-  { value: "5 FASI", label: "metodo FTC" },
+  { value: "5 PILASTRI", label: "del metodo FTC" },
   { value: "14+", label: "anni, ogni livello" },
   { value: `${site.entryTestPrice} €`, label: "test di ingresso" },
 ]

@@ -14,7 +14,7 @@ const stages = [
   },
   {
     title: "Autonomia progressiva",
-    text: "Una volta formato, puoi allenarti in autonomia per parte della seduta o nelle fasce autorizzate, mantenendo un riferimento tecnico.",
+    text: "Una volta acquisita la corretta tecnica, potrai svolgere il tuo programma con crescente autonomia, negli orari prenotati, mantenendo la supervisione tecnica e un percorso costantemente aggiornato.",
   },
 ]
 
