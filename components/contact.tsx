@@ -1,14 +1,15 @@
 import Image from "next/image"
+import Link from "next/link"
 import { site } from "@/lib/site"
 
 const nav = [
-  { href: "#metodo-ftc", label: "Metodo" },
-  { href: "#per-chi-e-ftc", label: "Per chi è FTC" },
-  { href: "#come-puoi-allenarti", label: "Allenamento" },
-  { href: "#assistenza-e-autonomia", label: "Assistenza" },
-  { href: "#test-di-ingresso", label: "Test di ingresso" },
-  { href: "#faq", label: "FAQ" },
-  { href: "#dove-siamo", label: "Dove siamo" },
+  { href: "/#metodo-ftc", label: "Metodo" },
+  { href: "/#per-chi-e-ftc", label: "Per chi è FTC" },
+  { href: "/#come-puoi-allenarti", label: "Allenamento" },
+  { href: "/#assistenza-e-autonomia", label: "Assistenza" },
+  { href: "/#test-di-ingresso", label: "Test di ingresso" },
+  { href: "/#faq", label: "FAQ" },
+  { href: "/#dove-siamo", label: "Dove siamo" },
 ]
 
 export function Contact() {
@@ -54,9 +55,13 @@ export function Contact() {
         </div>
 
         <div className="mt-10 flex flex-col gap-2 border-t border-white/10 pt-6 text-[12px] tracking-[0.1em] text-white/40 uppercase sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            FTC {year} — Adriano
-          </p>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <p>FTC {year} — Adriano</p>
+            <p>P.IVA {site.legal.vatNumber}</p>
+            <Link href="/privacy" className="transition-colors hover:text-primary">
+              Privacy Policy
+            </Link>
+          </div>
           <p>{site.district}, {site.city}</p>
         </div>
       </div>

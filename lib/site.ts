@@ -18,6 +18,12 @@ export const site = {
   // Non ricostruire né modificare graficamente il marchio.
   logo: { src: "/logo-ftc-orizzontale.jpg", width: 1410, height: 596 },
   logoFull: { src: "/logo-ftc-training-club.jpg", width: 1342, height: 779 },
+  // Società che gestisce la palestra: titolare del trattamento in /privacy.
+  // Sede legale coincidente con l'indirizzo della palestra.
+  legal: {
+    owner: "Brami Società Sportiva Dilettantistica a Responsabilità Limitata",
+    vatNumber: "11357610960",
+  },
   maxCapacity: 12,
   entryTestPrice: 35,
 } as const
