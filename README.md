@@ -13,8 +13,10 @@ Costruito con [Next.js](https://nextjs.org) e pubblicato su [Vercel](https://ver
 
 ## Branch e pubblicazione
 
-- `development` — le modifiche arrivano qui. Vercel crea un'anteprima a ogni push.
-- `main` — il sito pubblico. Le modifiche entrano solo tramite pull request approvata.
+- `main` — il sito pubblico. Ogni modifica salvata qui va online in circa un minuto. Le piccole modifiche ai contenuti si possono fare direttamente da GitHub, nel browser.
+- `development` — per le modifiche più grandi. Vercel crea un'anteprima a ogni push; quando va bene, si unisce a `main`.
+
+Se una modifica rompe il sito, la build su Vercel fallisce e resta online la versione precedente. Ogni versione resta nella cronologia e si può sempre ripristinare.
 
 ## Lavorare in locale
 
