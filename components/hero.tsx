@@ -19,23 +19,28 @@ export function Hero() {
       */}
       <div className="relative bg-black lg:flex lg:min-h-[min(calc(100svh-5rem),680px)] lg:items-center">
         {/*
-          Da computer la foto si ferma al margine destro del contenuto (come il
-          bottone nell'header), invece di arrivare al bordo della finestra.
+          Da computer la foto sta in un riquadro largo quanto il contenuto e si
+          ferma al suo margine destro (come il bottone nell'header). Ha una
+          larghezza propria, così non può collassare a zero.
         */}
-        <div className="relative aspect-[16/10] w-full sm:aspect-[2/1] lg:absolute lg:inset-y-0 lg:right-[max(3rem,calc((100%-var(--container-site))/2))] lg:left-[38%] lg:aspect-auto lg:w-auto">
-          <Image
-            src="/new_1.jpg"
-            alt="Sala di allenamento di FTC Adriano nel Quartiere Adriano a Milano"
-            fill
-            priority
-            sizes="(max-width: 1024px) 100vw, 55vw"
-            className="object-cover object-[55%_50%]"
-          />
-          {/* Sfumature verso il testo: in basso da telefono, a sinistra da computer. */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent lg:bg-gradient-to-r lg:via-black/20" />
+        <div className="lg:absolute lg:inset-0 lg:mx-auto lg:max-w-site-padded lg:px-12">
+          <div className="relative h-full">
+            <div className="relative aspect-[16/10] w-full sm:aspect-[2/1] lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[64%]">
+              <Image
+                src="/new_1.jpg"
+                alt="Sala di allenamento di FTC Adriano nel Quartiere Adriano a Milano"
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 60vw"
+                className="object-cover object-[55%_50%]"
+              />
+              {/* Sfumature verso il testo: in basso da telefono, a sinistra da computer. */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent lg:bg-gradient-to-r lg:via-black/20" />
+            </div>
+          </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[calc(var(--container-site)+6rem)] px-5 pb-12 sm:px-8 md:pb-16 lg:px-12 lg:py-20">
+        <div className="relative mx-auto w-full max-w-site-padded px-5 pb-12 sm:px-8 md:pb-16 lg:px-12 lg:py-20">
           <div className="lg:max-w-[34rem]">
             <div className="flex items-center gap-3 text-[11px] font-semibold tracking-[0.28em] text-white/70 uppercase">
               <span className="h-px w-10 bg-primary" />

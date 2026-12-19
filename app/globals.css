@@ -86,6 +86,8 @@
 @theme inline {
   /* Larghezza massima del contenuto in tutto il sito (classe max-w-site). */
   --container-site: 96rem;
+  /* Stessa larghezza più il padding laterale (2 x 3rem), per i blocchi con il padding interno. */
+  --container-site-padded: 102rem;
   --font-sans: "Helvetica Neue", Helvetica, Arial, ui-sans-serif, system-ui, sans-serif;
   --font-heading: "Magmawave", var(--font-magmawave), "Bebas Neue", sans-serif;
   --color-background: var(--background);
