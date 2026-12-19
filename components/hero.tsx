@@ -18,13 +18,17 @@ export function Hero() {
         sopra il testo. La foto è sempre la stessa: cambia solo il ritaglio.
       */}
       <div className="relative bg-black lg:flex lg:min-h-[min(calc(100svh-5rem),680px)] lg:items-center">
-        <div className="relative aspect-[16/10] w-full sm:aspect-[2/1] lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[62%]">
+        {/*
+          Da computer la foto si ferma al margine destro del contenuto (come il
+          bottone nell'header), invece di arrivare al bordo della finestra.
+        */}
+        <div className="relative aspect-[16/10] w-full sm:aspect-[2/1] lg:absolute lg:inset-y-0 lg:right-[max(3rem,calc((100%-72rem)/2+3rem))] lg:left-[38%] lg:aspect-auto lg:w-auto">
           <Image
             src="/new_1.jpg"
             alt="Sala di allenamento di FTC Adriano nel Quartiere Adriano a Milano"
             fill
             priority
-            sizes="(max-width: 1024px) 100vw, 62vw"
+            sizes="(max-width: 1024px) 100vw, 55vw"
             className="object-cover object-[55%_50%]"
           />
           {/* Sfumature verso il testo: in basso da telefono, a sinistra da computer. */}
