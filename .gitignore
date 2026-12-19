@@ -25,3 +25,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# materiale del cliente tenuto in locale, da non pubblicare
+/*.pdf
+/new_logo*.jpeg

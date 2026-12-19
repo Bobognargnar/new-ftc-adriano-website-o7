@@ -12,7 +12,7 @@ export const site = {
   phoneDisplay: "+39 351 781 4326",
   phoneHref: "tel:+393517814326",
   whatsapp: "https://wa.me/393517814326",
-  email: "info@ftcadriano.it",
+  email: "infoftcadriano@gmail.com",
   url: "https://ftcadriano.it",
   // Logo ufficiale (varianti approvate da FTC, solo rifilato il margine nero).
   // Non ricostruire né modificare graficamente il marchio.

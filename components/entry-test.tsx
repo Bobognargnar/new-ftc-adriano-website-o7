@@ -10,7 +10,7 @@ const flow = ["Contatto", "Test di Ingresso", "Valutazione", "Proposta del perco
 export function EntryTest() {
   return (
     <section id="test-di-ingresso" className="scroll-mt-20 bg-primary px-5 py-14 text-black sm:px-8 md:py-28 lg:px-12">
-      <div className="mx-auto w-full max-w-6xl">
+      <div className="mx-auto w-full max-w-site">
         <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
           <div className="border-t border-black/15 pt-6 md:pt-7">
             <div className="flex items-center gap-3 text-[11px] font-semibold tracking-[0.28em] uppercase">

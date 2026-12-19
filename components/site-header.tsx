@@ -15,7 +15,7 @@ export function SiteHeader() {
   return (
     // Fondo nero pieno: il logo è su nero, un fondo traslucido ne mostrerebbe i bordi.
     <header className="sticky top-0 z-50 border-b border-white/10 bg-black">
-      <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5 sm:px-8 md:h-20 lg:px-12">
+      <div className="mx-auto flex h-16 w-full max-w-site-padded items-center justify-between gap-4 px-5 sm:px-8 md:h-20 lg:px-12">
         <Link href="#top" className="flex shrink-0 items-center" aria-label={`${site.name} – home`}>
           <Image
             src={site.logo.src}
