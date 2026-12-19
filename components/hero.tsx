@@ -12,37 +12,59 @@ const facts = [
 export function Hero() {
   return (
     <section id="top" className="relative isolate">
-      {/* Foto protagonista: occupa quasi tutto lo schermo, il testo ci vive sopra. */}
-      <div className="relative flex items-end md:min-h-[calc(100svh-5rem)]">
-        <Image
-          src="/new_1.jpg"
-          alt="Sala di allenamento di FTC Adriano, palestra boutique nel Quartiere Adriano a Milano"
-          fill
-          priority
-          sizes="100vw"
-          className="-z-10 object-cover"
-        />
-        {/* Gradiente: tiene il testo leggibile senza spegnere la foto. */}
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/70 to-black/25" />
-        <div className="absolute inset-0 -z-10 bg-black/25" />
+      {/*
+        Layout chiesto dal titolare: testo a sinistra su fondo nero, foto della
+        sala a destra che sfuma nel nero. Da telefono la foto diventa una fascia
+        sopra il testo. La foto è sempre la stessa: cambia solo il ritaglio.
+      */}
+      <div className="relative bg-black lg:flex lg:min-h-[min(calc(100svh-5rem),680px)] lg:items-center">
+        <div className="relative aspect-[16/10] w-full sm:aspect-[2/1] lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[62%]">
+          <Image
+            src="/new_1.jpg"
+            alt="Sala di allenamento di FTC Adriano nel Quartiere Adriano a Milano"
+            fill
+            priority
+            sizes="(max-width: 1024px) 100vw, 62vw"
+            className="object-cover object-[55%_50%]"
+          />
+          {/* Sfumature verso il testo: in basso da telefono, a sinistra da computer. */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent lg:bg-gradient-to-r lg:via-black/20" />
+        </div>
 
-        <div className="mx-auto w-full max-w-6xl px-5 pt-40 pb-12 sm:px-8 md:pt-24 md:pb-20 lg:px-12">
-          <div className="flex items-center gap-3 text-[11px] font-semibold tracking-[0.28em] text-white/70 uppercase">
-            <span className="h-px w-10 bg-primary" />
-            {site.district} — {site.city}
+        <div className="relative mx-auto w-full max-w-6xl px-5 pb-12 sm:px-8 md:pb-16 lg:px-12 lg:py-20">
+          <div className="lg:max-w-[34rem]">
+            <div className="flex items-center gap-3 text-[11px] font-semibold tracking-[0.28em] text-white/70 uppercase">
+              <span className="h-px w-10 bg-primary" />
+              {site.district} — {site.city}
+            </div>
+
+            <h1 className="mt-5">
+              <span className="block font-heading text-[3.25rem] leading-[0.9] uppercase sm:text-7xl lg:text-[5.5rem]">
+                FTC Adriano
+              </span>
+              <span className="mt-4 inline-block bg-primary px-3 py-1.5 font-heading text-xl leading-tight text-black uppercase sm:text-2xl lg:text-[1.75rem]">
+                Studio di Allenamento Personalizzato
+              </span>
+            </h1>
+
+            <p className="mt-5 text-[13px] font-semibold tracking-[0.08em] text-white uppercase sm:text-sm">
+              Functional Training <span className="text-primary">·</span> Strength Training{" "}
+              <span className="text-primary">·</span> Cross Training
+            </p>
+
+            <div className="mt-6 space-y-3 text-base leading-relaxed text-white/75 sm:text-lg">
+              <p>
+                Ogni persona segue un programma individualizzato, costruito sulle proprie capacità, sul livello di
+                partenza e sugli obiettivi.
+              </p>
+              <p>
+                Un ambiente a capienza controllata, con valutazione iniziale, insegnamento tecnico, supervisione e
+                progressione nel tempo.
+              </p>
+            </div>
+
+            <CtaPair className="mt-9" />
           </div>
-
-          <h1 className="mt-6 max-w-5xl font-heading text-[2.6rem] leading-[0.92] uppercase sm:text-6xl lg:text-[5.25rem]">
-            <span className="block text-primary">FTC Adriano</span>
-            <span className="block">La palestra boutique dove l&rsquo;allenamento è costruito su di te</span>
-          </h1>
-
-          <p className="mt-7 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
-            Uno studio a capienza controllata, non una palestra ad accesso libero. FTC non vende una scheda: valuta
-            la persona, insegna il programma, costruisce autonomia e continua a far progredire il percorso nel tempo.
-          </p>
-
-          <CtaPair className="mt-9" />
         </div>
       </div>
 
