@@ -1,5 +1,5 @@
-import Image from "next/image"
 import { Section } from "./section"
+import { TrainingCarousel } from "./training-carousel"
 import { site } from "@/lib/site"
 
 const points = [
@@ -46,16 +46,8 @@ export function WhyDifferent() {
           ))}
         </ul>
 
-        <figure className="relative hidden aspect-[4/5] w-full lg:sticky lg:top-28 lg:block">
-          <Image
-            src="/new_9.jpg"
-            alt="Allenamento assistito in sala da FTC Adriano"
-            fill
-            sizes="(max-width: 1024px) 100vw, 45vw"
-            className="object-cover"
-          />
-          <span className="pointer-events-none absolute inset-0 border border-white/10" />
-        </figure>
+        {/* Visibile anche da telefono, sotto i punti, con larghezza contenuta. */}
+        <TrainingCarousel className="mx-auto w-full max-w-md lg:sticky lg:top-28 lg:mr-0 lg:ml-auto lg:max-w-[26rem]" />
       </div>
     </Section>
   )
