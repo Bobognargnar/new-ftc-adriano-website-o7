@@ -13,7 +13,7 @@ export const site = {
   phoneHref: "tel:+393517814326",
   whatsapp: "https://wa.me/393517814326",
   email: "infoftcadriano@gmail.com",
-  url: "https://ftcadriano.it",
+  url: "https://www.ftcadriano.it",
   // Logo ufficiale (varianti approvate da FTC, solo rifilato il margine nero).
   // Non ricostruire né modificare graficamente il marchio.
   logo: { src: "/logo-ftc-orizzontale.jpg", width: 1410, height: 596 },
