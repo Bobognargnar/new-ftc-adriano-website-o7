@@ -17,7 +17,7 @@ export function Contact() {
 
   return (
     <footer className="border-t border-white/10 bg-black px-5 py-12 sm:px-8 md:py-14 lg:px-12">
-      <div className="mx-auto w-full max-w-6xl">
+      <div className="mx-auto w-full max-w-site">
         <div className="grid gap-10 md:grid-cols-[1.2fr_1fr] md:gap-16">
           <div>
             <Image

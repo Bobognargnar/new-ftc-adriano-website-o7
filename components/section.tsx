@@ -44,7 +44,7 @@ export function Section({
       id={id}
       className={`scroll-mt-20 px-5 py-14 sm:px-8 md:py-28 lg:px-12 ${toneClass[tone]} ${className}`}
     >
-      <div className="mx-auto w-full max-w-6xl">
+      <div className="mx-auto w-full max-w-site">
         {(eyebrow || title || lead) && (
           <header className={`border-t ${rule} pt-6 md:pt-7 ${centered ? "text-center" : ""}`}>
             {(index || eyebrow) && (

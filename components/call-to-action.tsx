@@ -14,7 +14,7 @@ export function CallToAction() {
       />
       <div className="absolute inset-0 -z-10 bg-black/75" />
 
-      <div className="mx-auto w-full max-w-6xl">
+      <div className="mx-auto w-full max-w-site">
         <div className="flex items-center gap-3 text-[11px] font-semibold tracking-[0.28em] text-white/60 uppercase">
           <span className="h-px w-10 bg-primary" />
           Come si parte

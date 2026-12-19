@@ -84,6 +84,8 @@
 }
 
 @theme inline {
+  /* Larghezza massima del contenuto in tutto il sito (classe max-w-site). */
+  --container-site: 96rem;
   --font-sans: "Helvetica Neue", Helvetica, Arial, ui-sans-serif, system-ui, sans-serif;
   --font-heading: "Magmawave", var(--font-magmawave), "Bebas Neue", sans-serif;
   --color-background: var(--background);

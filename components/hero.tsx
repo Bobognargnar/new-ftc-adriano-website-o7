@@ -22,7 +22,7 @@ export function Hero() {
           Da computer la foto si ferma al margine destro del contenuto (come il
           bottone nell'header), invece di arrivare al bordo della finestra.
         */}
-        <div className="relative aspect-[16/10] w-full sm:aspect-[2/1] lg:absolute lg:inset-y-0 lg:right-[max(3rem,calc((100%-72rem)/2+3rem))] lg:left-[38%] lg:aspect-auto lg:w-auto">
+        <div className="relative aspect-[16/10] w-full sm:aspect-[2/1] lg:absolute lg:inset-y-0 lg:right-[max(3rem,calc((100%-var(--container-site))/2))] lg:left-[38%] lg:aspect-auto lg:w-auto">
           <Image
             src="/new_1.jpg"
             alt="Sala di allenamento di FTC Adriano nel Quartiere Adriano a Milano"
@@ -35,7 +35,7 @@ export function Hero() {
           <div className="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent lg:bg-gradient-to-r lg:via-black/20" />
         </div>
 
-        <div className="relative mx-auto w-full max-w-6xl px-5 pb-12 sm:px-8 md:pb-16 lg:px-12 lg:py-20">
+        <div className="relative mx-auto w-full max-w-[calc(var(--container-site)+6rem)] px-5 pb-12 sm:px-8 md:pb-16 lg:px-12 lg:py-20">
           <div className="lg:max-w-[34rem]">
             <div className="flex items-center gap-3 text-[11px] font-semibold tracking-[0.28em] text-white/70 uppercase">
               <span className="h-px w-10 bg-primary" />
@@ -74,7 +74,7 @@ export function Hero() {
 
       {/* Barra dati: linee nette, nessun riquadro. */}
       <div className="border-y border-white/10 bg-black">
-        <dl className="mx-auto grid max-w-6xl grid-cols-2 sm:grid-cols-4">
+        <dl className="mx-auto grid max-w-site grid-cols-2 sm:grid-cols-4">
           {facts.map((fact) => (
             <div
               key={fact.label}
