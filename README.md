@@ -1,32 +1,30 @@
-# new FTC Adriano website!!
+# FTC Adriano — sito web
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+Sito di [FTC Adriano](https://ftcadriano.it), studio di allenamento personalizzato nel Quartiere Adriano a Milano.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/fbrlarosa-gmailcoms-projects/v0-new-ftc-adriano-website)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/projects/ASgRLtho96b)
+Costruito con [Next.js](https://nextjs.org) e pubblicato su [Vercel](https://vercel.com).
 
-## Overview
+## Dove si trova cosa
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+- `lib/site.ts` — nome, indirizzo, telefono, email e dati legali, usati in tutto il sito.
+- `components/` — le sezioni della home page, una per file.
+- `app/privacy/` — la pagina Privacy Policy.
+- `public/` — foto, logo e icone.
 
-## Deployment
+## Branch e pubblicazione
 
-Your project is live at:
+- `development` — le modifiche arrivano qui. Vercel crea un'anteprima a ogni push.
+- `main` — il sito pubblico. Le modifiche entrano solo tramite pull request approvata.
 
-**[https://vercel.com/fbrlarosa-gmailcoms-projects/v0-new-ftc-adriano-website](https://vercel.com/fbrlarosa-gmailcoms-projects/v0-new-ftc-adriano-website)**
+## Lavorare in locale
 
-## Build your app
+```bash
+pnpm install
+pnpm dev
+```
 
-Continue building your app on:
+Il sito è su http://localhost:3000.
 
-**[https://v0.app/chat/projects/ASgRLtho96b](https://v0.app/chat/projects/ASgRLtho96b)**
+## Diritti
 
-## How It Works
-
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
-5. -.-!!
-
+© FTC Adriano. Tutti i diritti riservati. Il codice è consultabile, ma testi, foto e marchio non possono essere riutilizzati senza autorizzazione.
