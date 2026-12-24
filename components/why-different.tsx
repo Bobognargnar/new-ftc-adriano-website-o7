@@ -25,8 +25,8 @@ export function WhyDifferent() {
       eyebrow="Perché FTC"
       title={
         <>
-          Non un semplice accesso alla sala
-          <br className="hidden sm:block" /> Un percorso costruito su di te
+          Non un semplice accesso alla sala,
+          <br className="hidden sm:block" /> ma un percorso costruito su di te
         </>
       }
       tone="shade"
